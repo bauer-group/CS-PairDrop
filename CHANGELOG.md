@@ -4,6 +4,12 @@ All notable changes to this project are documented here. This file is maintained
 automatically by [semantic-release](https://github.com/semantic-release/semantic-release)
 on every release to `main`.
 
+## [0.1.34](https://github.com/bauer-group/CS-PairDrop/compare/v0.1.33...v0.1.34) (2026-12-16)
+
+### 🔧 Maintenance
+
+* **deps:** update base image alpine, alpine-config [skip ci] ([23072fc](https://github.com/bauer-group/CS-PairDrop/commit/23072fcd003e2e4a0a0b01ad2ce6ac7e7e98ad5a))
+
 ## [0.1.33](https://github.com/bauer-group/CS-PairDrop/compare/v0.1.32...v0.1.33) (2026-12-13)
 
 ### 🔧 Maintenance
