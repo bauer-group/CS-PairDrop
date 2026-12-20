@@ -4,6 +4,12 @@ All notable changes to this project are documented here. This file is maintained
 automatically by [semantic-release](https://github.com/semantic-release/semantic-release)
 on every release to `main`.
 
+## [0.1.35](https://github.com/bauer-group/CS-PairDrop/compare/v0.1.34...v0.1.35) (2026-12-20)
+
+### 🔧 Maintenance
+
+* **deps:** update base image pairdrop [skip ci] ([b8bcf83](https://github.com/bauer-group/CS-PairDrop/commit/b8bcf8387b9b27d8aa17a86290b12428f4b935ac))
+
 ## [0.1.34](https://github.com/bauer-group/CS-PairDrop/compare/v0.1.33...v0.1.34) (2026-12-16)
 
 ### 🔧 Maintenance
